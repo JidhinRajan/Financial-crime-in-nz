@@ -39,5 +39,3 @@ Both scripts use local Windows paths and install packages as they run. They need
 **Classification** uses dplyr, readr, ggplot2, caret, corrplot, tidyr, tidyverse, reshape2, psych, car, pROC, PRROC, randomForest, gbm, e1071, xgboost, NeuralNetTools, neuralnet, nnet and class.
 
 </details>
-
-I wrote the scripts for my coursework. ChatGPT helped review the code and edit these notes.
